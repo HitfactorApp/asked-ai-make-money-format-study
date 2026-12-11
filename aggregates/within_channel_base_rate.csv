@@ -1,0 +1,8 @@
+key,pct,one_in_n
+2x,25.08,4
+3x,16.73,6
+5x,9.93,10
+10x,4.68,21
+n_videos,15007,
+format_ge10x_pct,16.0,
+lift_vs_niche,3.42,

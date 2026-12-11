@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this replication package or cite this study, please use the metadata below."
+type: dataset
+title: "Hitfactor Labs Study 006: The Outlier Format Test, \"I Asked AI to Make Me Money\" (Replication Package)"
+authors:
+  - family-names: "Heisig"
+    given-names: "Matt"
+    affiliation: "Hitfactor"
+version: "006-v1.0"
+date-released: "2026-06-23"
+license: CC-BY-4.0
+url: "https://hitfactorapp.com/labs/2026-outlier-format-test/"
+repository-code: "https://github.com/HitFactorApp/asked-ai-make-money-format-study"
+keywords:
+  - youtube
+  - youtube-analytics
+  - data-science
+  - open-science
+  - open-data
+  - hitfactor-labs

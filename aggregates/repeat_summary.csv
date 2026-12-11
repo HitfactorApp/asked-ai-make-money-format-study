@@ -1,0 +1,4 @@
+stat,value
+channels_with_2plus_scoreable_attempts,9
+channels_that_ever_hit_5x,3
+channels_that_hit_5x_on_2plus_attempts,2

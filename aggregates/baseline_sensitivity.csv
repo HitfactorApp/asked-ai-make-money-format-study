@@ -1,0 +1,11 @@
+window,basis,n,median_mult,pct_below_1x,pct_ge_10x
+60d,median,79,1.455,35.4,16.5
+60d,mean,79,0.804,51.9,11.4
+90d,median,80,1.418,38.8,16.3
+90d,mean,80,0.796,56.3,6.3
+180d,median,82,1.425,36.6,15.9
+180d,mean,82,0.762,56.1,8.5
+365d,median,82,1.503,36.6,15.9
+365d,mean,82,0.76,57.3,8.5
+all-prior,median,82,1.483,39,15.9
+all-prior,mean,82,0.659,59.8,6.1

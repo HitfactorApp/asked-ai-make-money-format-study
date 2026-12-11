@@ -1,0 +1,30 @@
+{
+  "upload_type": "publication",
+  "publication_type": "report",
+  "title": "Hitfactor Labs Study 006: The Outlier Format Test — \"I Asked AI to Make Me Money\"",
+  "description": "Observational census of one YouTube title format: 97 long-form videos across 85 channels that use the \"I asked AI to make me money\" title. Each video is scored against its own channel's prior 90-day median and compared with the same channels' 15,007 other videos. Descriptive study, not pre-registered. Identified dataset of public titles and view counts, with a script that rebuilds the aggregate tables. Full interactive write-up: https://hitfactorapp.com/labs/2026-outlier-format-test/",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Heisig, Matt",
+      "affiliation": "Hitfactor (https://hitfactorapp.com)"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://hitfactorapp.com/labs/2026-outlier-format-test/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "keywords": [
+    "YouTube",
+    "outlier videos",
+    "title format",
+    "empirical study",
+    "open data",
+    "Hitfactor Labs"
+  ]
+}

@@ -1,0 +1,13 @@
+stat,value
+n_videos,97
+n_channels,85
+p10_views,6.0
+p25_views,27.0
+p50_views,573.0
+p75_views,10140.0
+p90_views,127850.0
+max_views,2313824
+videos_under_1k,53
+videos_1k_to_10k,19
+videos_10k_to_100k,11
+videos_over_100k,14

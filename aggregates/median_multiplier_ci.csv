@@ -1,0 +1,2 @@
+n,median,boot_ci_lo,boot_ci_hi,_method
+81,1.391,0.93,2.19,"10k video bootstrap, seed 42"

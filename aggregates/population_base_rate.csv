@@ -1,0 +1,8 @@
+level,same_def_pct,same_def_one_in_n,channel_mean_pct,channel_mean_one_in_n,_source
+2x,,,9.4,11,channel_mean full-pop n=767484; same_def ~400-ch sample n~25719; methodology.md
+3x,12.53,8,4.99,20,channel_mean full-pop n=767484; same_def ~400-ch sample n~25719; methodology.md
+5x,7.15,14,2.24,45,channel_mean full-pop n=767484; same_def ~400-ch sample n~25719; methodology.md
+10x,3.6,28,0.73,136,channel_mean full-pop n=767484; same_def ~400-ch sample n~25719; methodology.md
+20x,2.02,50,0.21,467,channel_mean full-pop n=767484; same_def ~400-ch sample n~25719; methodology.md
+50x,,,0.032,3155,channel_mean full-pop n=767484; same_def ~400-ch sample n~25719; methodology.md
+100x,,,0.007,14200,channel_mean full-pop n=767484; same_def ~400-ch sample n~25719; methodology.md
