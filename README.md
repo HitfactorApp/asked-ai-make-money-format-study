@@ -1,5 +1,7 @@
 # 006 — "I Asked AI To Make Me Money": does the format deliver?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25097378.svg)](https://doi.org/10.5281/zenodo.25097378)
+
 **Status:** Published 2026-06-23. **Read the study:** https://hitfactorapp.com/labs/2026-outlier-format-test/
 **One-line question:** Across every YouTube video we can find that uses the "I asked [an AI] to make me money" title format, how does the video actually perform — and is it the reliable outlier its promoters claim?
 
